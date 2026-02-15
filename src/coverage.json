@@ -1,0 +1,198 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-14T06:13:24.533Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 9,
+    "implemented": 8,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Rebrand the existing single-page site content from the current restaurant branding to the company profile for “SURYA ITTA UDHYOG (Manufacturing)”, and ensure all user-facing text is in English.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/delightgo/components/StickyHeader.tsx",
+          "frontend/src/components/delightgo/sections/HeroSection.tsx",
+          "frontend/src/components/delightgo/sections/AboutSection.tsx",
+          "frontend/src/components/delightgo/sections/FooterSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/delightgo/components/StickyHeader.tsx",
+          "frontend/src/components/delightgo/sections/HeroSection.tsx",
+          "frontend/src/components/delightgo/sections/AboutSection.tsx",
+          "frontend/src/components/delightgo/sections/FooterSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Add a coherent, brick/manufacturing-themed visual design (colors, typography, spacing, imagery) applied consistently across all sections, avoiding a blue/purple color scheme.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/src/components/delightgo/sections/HeroSection.tsx",
+          "frontend/src/components/delightgo/sections/AboutSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/src/components/delightgo/sections/HeroSection.tsx",
+          "frontend/src/components/delightgo/sections/AboutSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Create/replace page sections to include: About Company, Vision & Mission, Opportunity, CSR Activity, Careers, Products (brick product showcase with images), Orders (offline + online), Payments (bank details + eSewa option), Contact/Company Details, and Comments.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/delightgo/DelightGoPage.tsx",
+          "frontend/src/components/delightgo/components/StickyHeader.tsx",
+          "frontend/src/components/delightgo/sections/VisionMissionSection.tsx",
+          "frontend/src/components/delightgo/sections/OpportunitySection.tsx",
+          "frontend/src/components/delightgo/sections/CsrActivitySection.tsx",
+          "frontend/src/components/delightgo/sections/CareersSection.tsx",
+          "frontend/src/components/delightgo/sections/ProductsSection.tsx",
+          "frontend/src/components/delightgo/sections/OrdersSection.tsx",
+          "frontend/src/components/delightgo/sections/PaymentsSection.tsx",
+          "frontend/src/components/delightgo/sections/CommentsSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/delightgo/DelightGoPage.tsx",
+          "frontend/src/components/delightgo/components/StickyHeader.tsx",
+          "frontend/src/components/delightgo/sections/VisionMissionSection.tsx",
+          "frontend/src/components/delightgo/sections/OpportunitySection.tsx",
+          "frontend/src/components/delightgo/sections/CsrActivitySection.tsx",
+          "frontend/src/components/delightgo/sections/CareersSection.tsx",
+          "frontend/src/components/delightgo/sections/ProductsSection.tsx",
+          "frontend/src/components/delightgo/sections/OrdersSection.tsx",
+          "frontend/src/components/delightgo/sections/PaymentsSection.tsx",
+          "frontend/src/components/delightgo/sections/CommentsSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Display the provided company details prominently in the Contact/Company Details section (and where appropriate in footer): VAT No 301579449; Address: Vageshwari TitraunaParsagadhi; Effective Registration Date: 2060.09.09; Owner: SINGHASAN SHAH TELI; Phone: 9855027581; Email: SURYAITTA@GMAIL.COM; Accountant: Shyam Mandal.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/delightgo/sections/ContactSection.tsx",
+          "frontend/src/components/delightgo/sections/FooterSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/delightgo/sections/ContactSection.tsx",
+          "frontend/src/components/delightgo/sections/FooterSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Implement an online order feature: a frontend order form that submits orders to the backend for storage and shows a success state; include an offline-order info block for phone-based ordering.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/delightgo/sections/OrdersSection.tsx",
+          "frontend/src/components/delightgo/hooks/useOrderForm.ts",
+          "frontend/src/components/delightgo/hooks/useOrdersApi.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/delightgo/sections/OrdersSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Implement a Payments section that provides (1) a Bank Details option (static content block) and (2) an eSewa payment option (static content block, optionally including a provided/generated image such as a QR or badge). Do not integrate third-party payment APIs.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/delightgo/sections/PaymentsSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/delightgo/sections/PaymentsSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Implement a public Comments feature: users can submit a comment/feedback and see a list of recent comments loaded from the backend.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/delightgo/sections/CommentsSection.tsx",
+          "frontend/src/components/delightgo/hooks/useCommentsApi.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/delightgo/sections/CommentsSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Backend (single Motoko actor): add stable storage and methods to create and list Orders and Comments, suitable for use by the React frontend via the generated canister interface.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Add and render required generated static images for the new brand (logo, hero background, product image, eSewa visual). Store them under frontend/public/assets/generated and reference them directly from the UI.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/surya-itta-logo.dim_512x512.png",
+          "frontend/public/assets/generated/surya-itta-hero-bg.dim_1920x1080.png",
+          "frontend/public/assets/generated/surya-itta-product-bricks.dim_1400x900.png",
+          "frontend/public/assets/generated/esewa-payment-visual.dim_900x900.png",
+          "frontend/src/components/delightgo/components/StickyHeader.tsx",
+          "frontend/src/components/delightgo/sections/HeroSection.tsx",
+          "frontend/src/components/delightgo/sections/ProductsSection.tsx",
+          "frontend/src/components/delightgo/sections/FooterSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/surya-itta-logo.dim_512x512.png",
+          "frontend/public/assets/generated/surya-itta-hero-bg.dim_1920x1080.png",
+          "frontend/public/assets/generated/surya-itta-product-bricks.dim_1400x900.png",
+          "frontend/public/assets/generated/esewa-payment-visual.dim_900x900.png",
+          "frontend/src/components/delightgo/components/StickyHeader.tsx",
+          "frontend/src/components/delightgo/sections/HeroSection.tsx",
+          "frontend/src/components/delightgo/sections/ProductsSection.tsx",
+          "frontend/src/components/delightgo/sections/FooterSection.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/assets/generated/esewa-payment-visual.dim_900x900.png",
+    "frontend/public/assets/generated/surya-itta-hero-bg.dim_1920x1080.png",
+    "frontend/public/assets/generated/surya-itta-logo.dim_512x512.png",
+    "frontend/public/assets/generated/surya-itta-product-bricks.dim_1400x900.png",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/delightgo/DelightGoPage.tsx",
+    "frontend/src/components/delightgo/components/MenuImageModal.tsx",
+    "frontend/src/components/delightgo/components/StickyHeader.tsx",
+    "frontend/src/components/delightgo/content/uploads.ts",
+    "frontend/src/components/delightgo/hooks/useContactForm.ts",
+    "frontend/src/components/delightgo/sections/AboutSection.tsx",
+    "frontend/src/components/delightgo/sections/CareersSection.tsx",
+    "frontend/src/components/delightgo/sections/CommentsSection.tsx",
+    "frontend/src/components/delightgo/sections/ContactSection.tsx",
+    "frontend/src/components/delightgo/sections/CsrActivitySection.tsx",
+    "frontend/src/components/delightgo/sections/FooterSection.tsx",
+    "frontend/src/components/delightgo/sections/HeroSection.tsx",
+    "frontend/src/components/delightgo/sections/MenuSection.tsx",
+    "frontend/src/components/delightgo/sections/OpportunitySection.tsx",
+    "frontend/src/components/delightgo/sections/OrdersSection.tsx",
+    "frontend/src/components/delightgo/sections/PaymentsSection.tsx",
+    "frontend/src/components/delightgo/sections/ProductsSection.tsx",
+    "frontend/src/components/delightgo/sections/VisionMissionSection.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

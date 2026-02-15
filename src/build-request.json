@@ -1,0 +1,195 @@
+{
+  "kind": "build_request",
+  "title": "Build SURYA ITTA UDHYOG manufacturing business site with products, orders, payments, and comments",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Rebrand the existing single-page site content from the current restaurant branding to the company profile for “SURYA ITTA UDHYOG (Manufacturing)”, and ensure all user-facing text is in English.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "Crate weBUILD APP FOR SURYA ITTA UDHYOG(Manufacturing)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The site no longer mentions “Delight Go”, restaurant-specific copy, menus, or restaurant CTAs.",
+        "Primary brand name displayed across header/hero/footer is “SURYA ITTA UDHYOG”.",
+        "All section headings, descriptions, and form labels are in English."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add a coherent, brick/manufacturing-themed visual design (colors, typography, spacing, imagery) applied consistently across all sections, avoiding a blue/purple color scheme.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "Crate weBUILD APP FOR SURYA ITTA UDHYOG(Manufacturing)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The visual theme feels consistent across hero, sections, cards, and forms (e.g., earthy/terracotta/industrial palette).",
+        "No dominant blue/purple theme is used."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create/replace page sections to include: About Company, Vision & Mission, Opportunity, CSR Activity, Careers, Products (brick product showcase with images), Orders (offline + online), Payments (bank details + eSewa option), Contact/Company Details, and Comments.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "Include :\n\nAbout company \n\nVision and mission\n\nOpportunity\n\nPRODUCT IMAGE\n\nCarrier\n\nCSR ACTIVITY\n\nProduct :No 1 quailty of brick\n\nOrder :offline and online both\n\nPAYMENT:BANK DETAIL OPTION AND ESEWA \n\nCOMMENT"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Sticky navigation allows smooth-scrolling to each major section (About, Vision & Mission, Opportunity, CSR, Careers, Products, Orders, Payments, Contact, Comments).",
+        "Each requested section is present and contains appropriate English placeholder/supporting copy where the user did not provide details.",
+        "Products section includes at least one featured product: “No 1 quality of brick” with an image and short description.",
+        "Orders section clearly distinguishes offline ordering instructions vs an online order form.",
+        "Payments section shows a bank-details block and an eSewa option block (instructions + image if provided/generated)."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Display the provided company details prominently in the Contact/Company Details section (and where appropriate in footer): VAT No 301579449; Address: Vageshwari TitraunaParsagadhi; Effective Registration Date: 2060.09.09; Owner: SINGHASAN SHAH TELI; Phone: 9855027581; Email: SURYAITTA@GMAIL.COM; Accountant: Shyam Mandal.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "VAT NO:301579449 \n\nADDRESS:Vageshwari TitraunaParsagadhi\n\nEffective Registration Date: 2060.09.09\n\nOwner:SINGHASAN SHAH TELI\n\nPhone:9855027581\nEmail:SURYAITTA@GMAIL.COM\n\nAccountant: Shyam Mandal"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact/Company Details section shows all provided fields exactly as supplied (including capitalization and numbers).",
+        "Email is rendered as a clickable mailto link and phone as a clickable tel link.",
+        "Footer includes at least company name and phone/email."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement an online order feature: a frontend order form that submits orders to the backend for storage and shows a success state; include an offline-order info block for phone-based ordering.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "Order :offline and online both"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Online order form collects at minimum: customer name, phone, optional email, delivery address/location text, quantity/requirements, and notes.",
+        "Submitting an order persists it in the Motoko backend and returns a confirmation to the UI.",
+        "UI shows validation errors for required fields and a clear success message on completion.",
+        "Offline order block displays instructions referencing the provided phone number (9855027581)."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement a Payments section that provides (1) a Bank Details option (static content block) and (2) an eSewa payment option (static content block, optionally including a provided/generated image such as a QR or badge). Do not integrate third-party payment APIs.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "PAYMENT:BANK DETAIL OPTION AND ESEWA"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Payments section includes separate clearly-labeled blocks for “Bank Details” and “eSewa”.",
+        "No external payment API calls are used; the section is informational/instructional only.",
+        "If an eSewa image is generated/provided, it is shown as a static asset from frontend/public/assets/generated."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Implement a public Comments feature: users can submit a comment/feedback and see a list of recent comments loaded from the backend.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "COMMENT"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Comments form collects at minimum: name and comment text (optional phone/email allowed).",
+        "Submitting a comment persists it in the Motoko backend.",
+        "Comments section displays a list of recent comments (newest first) after page refresh.",
+        "Basic input validation is present (e.g., required fields, reasonable max lengths)."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Backend (single Motoko actor): add stable storage and methods to create and list Orders and Comments, suitable for use by the React frontend via the generated canister interface.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "Order :offline and online both\n\nCOMMENT"
+        ]
+      },
+      "acceptanceCriteria": [
+        "backend/main.mo defines data types for Order and Comment and stores them in stable state.",
+        "Backend exposes at least: createOrder, listOrders (or listRecentOrders), createComment, listComments (or listRecentComments).",
+        "Calls from the frontend succeed without authentication (public access) unless later requested.",
+        "No additional backend canisters/services are introduced (single-actor architecture is preserved)."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add and render required generated static images for the new brand (logo, hero background, product image, eSewa visual). Store them under frontend/public/assets/generated and reference them directly from the UI.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "PRODUCT IMAGE",
+          "PAYMENT:BANK DETAIL OPTION AND ESEWA"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All required generated images exist under frontend/public/assets/generated with the exact filenames specified in imageRequirements.required.",
+        "Header/hero uses the new company logo and new hero background image.",
+        "Products section displays the generated product image."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Backend must remain a single Motoko actor in backend/main.mo; do not introduce additional backend services.",
+    "Do not edit files under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or any files under frontend/src/components/ui.",
+    "Do not implement third-party payment API integrations for eSewa; provide informational UI only.",
+    "Do not route generated images through the backend; use static assets in frontend/public/assets/generated."
+  ],
+  "nonGoals": [
+    "Internet Identity authentication and admin dashboards for managing orders/comments.",
+    "Online payment processing, transaction verification, or payment status tracking for eSewa/bank transfers.",
+    "Real-time updates (websockets) for new comments/orders."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Company logo for SURYA ITTA UDHYOG in an industrial/brick-manufacturing style (surya-itta-logo.dim_512x512.png)",
+      "Hero background image featuring a brick kiln / brick stacks / manufacturing scene with warm earthy tones (surya-itta-hero-bg.dim_1920x1080.png)",
+      "High-quality product image of stacked finished clay bricks (surya-itta-product-bricks.dim_1400x900.png)",
+      "eSewa payment visual badge or QR-style graphic in green tones (esewa-payment-visual.dim_900x900.png)"
+    ],
+    "edits": []
+  }
+}

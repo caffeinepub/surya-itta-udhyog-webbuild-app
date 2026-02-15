@@ -1,0 +1,263 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "SURYA ITTA UDHYOG manufacturing business single-page site (products, orders, payments, comments)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Replace all restaurant (“Delight Go”) branding/copy with English company-profile content for “SURYA ITTA UDHYOG (Manufacturing)”.",
+      "acceptanceCriteria": [
+        "The site no longer mentions “Delight Go”, restaurant-specific copy, menus, or restaurant CTAs.",
+        "Primary brand name displayed across header/hero/footer is “SURYA ITTA UDHYOG”.",
+        "All section headings, descriptions, and form labels are in English."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/delightgo/components/StickyHeader.tsx",
+          "operation": "modify",
+          "description": "Update brand name/tagline, aria labels, and navigation labels to manufacturing-focused English copy; replace restaurant nav items with the new required sections. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Replace hero headings/tagline/CTA copy with SURYA ITTA UDHYOG manufacturing-focused English content and update CTAs to scroll to Products/Orders/Contact (instead of menu). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/AboutSection.tsx",
+          "operation": "modify",
+          "description": "Replace restaurant story/features with an English company overview suitable for a brick manufacturing business; remove restaurant imagery/copy. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/FooterSection.tsx",
+          "operation": "modify",
+          "description": "Replace restaurant footer text with SURYA ITTA UDHYOG English copy and remove restaurant-specific sections (e.g., opening hours) as needed to match a manufacturing profile. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Apply a consistent brick/manufacturing-themed visual design (earthy/terracotta/industrial), avoiding blue/purple dominance.",
+      "acceptanceCriteria": [
+        "The visual theme feels consistent across hero, sections, cards, and forms (e.g., earthy/terracotta/industrial palette).",
+        "No dominant blue/purple theme is used."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Adjust CSS color variables and base styles to reinforce a warm terracotta/earth/industrial palette; ensure consistency across backgrounds, borders, and accents and avoid blue/purple dominance. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Refine hero overlay/gradient and spacing to align with the brick/manufacturing theme and improve legibility over the new hero background image. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/AboutSection.tsx",
+          "operation": "modify",
+          "description": "Update section layout, card styling, and icon usage to a more industrial/manufacturing feel while keeping consistency with global theme. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Restructure the single-page layout to include all required sections (About, Vision & Mission, Opportunity, CSR, Careers, Products, Orders, Payments, Contact/Company Details, Comments) with sticky smooth-scroll navigation.",
+      "acceptanceCriteria": [
+        "Sticky navigation allows smooth-scrolling to each major section (About, Vision & Mission, Opportunity, CSR, Careers, Products, Orders, Payments, Contact, Comments).",
+        "Each requested section is present and contains appropriate English placeholder/supporting copy where the user did not provide details.",
+        "Products section includes at least one featured product: “No 1 quality of brick” with an image and short description.",
+        "Orders section clearly distinguishes offline ordering instructions vs an online order form.",
+        "Payments section shows a bank-details block and an eSewa option block (instructions + image if provided/generated)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/delightgo/DelightGoPage.tsx",
+          "operation": "modify",
+          "description": "Replace the current section composition (Menu/Contact) with the required manufacturing sections in the correct order and ensure each section has the required anchor id for smooth scrolling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/components/StickyHeader.tsx",
+          "operation": "modify",
+          "description": "Update navItems to link to #about, #vision-mission, #opportunity, #csr, #careers, #products, #orders, #payments, #contact, #comments and keep sticky smooth-scrolling behavior. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/VisionMissionSection.tsx",
+          "operation": "create",
+          "description": "Create a Vision & Mission section with English placeholder copy appropriate for a brick manufacturing business and an id of vision-mission. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/OpportunitySection.tsx",
+          "operation": "create",
+          "description": "Create an Opportunity section describing business opportunities (dealers/contractors/bulk supply) with English placeholder copy and an id of opportunity. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/CsrActivitySection.tsx",
+          "operation": "create",
+          "description": "Create a CSR Activity section with English placeholder copy and an id of csr. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/CareersSection.tsx",
+          "operation": "create",
+          "description": "Create a Careers section with English placeholder copy and a simple interest form (non-auth, informational) and an id of careers. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/ProductsSection.tsx",
+          "operation": "create",
+          "description": "Create a Products showcase section (cards) featuring at least “No 1 quality of brick” with the generated product image and an id of products. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/OrdersSection.tsx",
+          "operation": "create",
+          "description": "Create an Orders section containing an offline order info block and an online order form area (wired to backend calls per REQ-5) and an id of orders. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/PaymentsSection.tsx",
+          "operation": "create",
+          "description": "Create a Payments section with clearly separated Bank Details and eSewa informational blocks (wired to static assets per REQ-6/REQ-9) and an id of payments. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/CommentsSection.tsx",
+          "operation": "create",
+          "description": "Create a Comments section with a submission form and recent comments list (wired to backend calls per REQ-7) and an id of comments. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Show the provided company details exactly in the Contact/Company Details section and include company name + phone/email in the footer with tel/mailto links.",
+      "acceptanceCriteria": [
+        "Contact/Company Details section shows all provided fields exactly as supplied (including capitalization and numbers).",
+        "Email is rendered as a clickable mailto link and phone as a clickable tel link.",
+        "Footer includes at least company name and phone/email."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/delightgo/sections/ContactSection.tsx",
+          "operation": "modify",
+          "description": "Replace the restaurant contact info and map placeholder copy with a Contact/Company Details section that displays: VAT No 301579449; Address: Vageshwari TitraunaParsagadhi; Effective Registration Date: 2060.09.09; Owner: SINGHASAN SHAH TELI; Phone: 9855027581; Email: SURYAITTA@GMAIL.COM; Accountant: Shyam Mandal. Ensure phone uses tel and email uses mailto, and keep all labels/content in English. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/FooterSection.tsx",
+          "operation": "modify",
+          "description": "Update footer branding to “SURYA ITTA UDHYOG” and include clickable phone/email (9855027581, SURYAITTA@GMAIL.COM) at minimum; remove or replace restaurant-specific blocks as needed. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add an online order form that submits to the backend for storage and shows validation + success state, plus an offline order info block referencing the provided phone number.",
+      "acceptanceCriteria": [
+        "Online order form collects at minimum: customer name, phone, optional email, delivery address/location text, quantity/requirements, and notes.",
+        "Submitting an order persists it in the Motoko backend and returns a confirmation to the UI.",
+        "UI shows validation errors for required fields and a clear success message on completion.",
+        "Offline order block displays instructions referencing the provided phone number (9855027581)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/delightgo/sections/OrdersSection.tsx",
+          "operation": "create",
+          "description": "Implement the Orders section UI: offline order instructions referencing 9855027581 and an online order form with required fields, validation, and a success state. Wire the submit handler to call the backend capability for storing an order (via the existing actor). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/hooks/useOrderForm.ts",
+          "operation": "create",
+          "description": "Create a dedicated hook to manage online order form state, field validation, submission, and success/error UI state (without modifying forbidden hooks). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/hooks/useOrdersApi.ts",
+          "operation": "create",
+          "description": "Create a small API/helper hook that uses the existing useActor hook to call the backend order storage capability and returns a typed result for the UI. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add a Payments section with static Bank Details and eSewa informational blocks; no third-party payment API integration; show eSewa image if generated.",
+      "acceptanceCriteria": [
+        "Payments section includes separate clearly-labeled blocks for “Bank Details” and “eSewa”.",
+        "No external payment API calls are used; the section is informational/instructional only.",
+        "If an eSewa image is generated/provided, it is shown as a static asset from frontend/public/assets/generated."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/delightgo/sections/PaymentsSection.tsx",
+          "operation": "create",
+          "description": "Implement Payments UI with two clearly-labeled informational blocks: “Bank Details” (static text placeholders) and “eSewa” (static instructions) and render the static image from frontend/public/assets/generated/esewa-payment-visual.dim_900x900.png. Ensure there are no external payment API calls. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Add a public Comments feature: submit feedback and display recent comments loaded from the backend (newest first after refresh) with basic validation.",
+      "acceptanceCriteria": [
+        "Comments form collects at minimum: name and comment text (optional phone/email allowed).",
+        "Submitting a comment persists it in the Motoko backend.",
+        "Comments section displays a list of recent comments (newest first) after page refresh.",
+        "Basic input validation is present (e.g., required fields, reasonable max lengths)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/delightgo/sections/CommentsSection.tsx",
+          "operation": "create",
+          "description": "Implement a Comments section with a form (name + comment required, optional phone/email fields) and a list of recent comments loaded from the backend capability. Sort newest-first in the UI and ensure refresh shows persisted comments. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/hooks/useCommentsApi.ts",
+          "operation": "create",
+          "description": "Create a helper hook using the existing useActor hook to load recent comments and submit a new comment, integrating with React Query for caching/refetch (without modifying forbidden hooks). Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add and render required generated static images (logo, hero background, product image, eSewa visual) from frontend/public/assets/generated.",
+      "acceptanceCriteria": [
+        "All required generated images exist under frontend/public/assets/generated with the exact filenames specified in imageRequirements.required.",
+        "Header/hero uses the new company logo and new hero background image.",
+        "Products section displays the generated product image."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/surya-itta-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated static company logo asset at the exact path frontend/public/assets/generated/surya-itta-logo.dim_512x512.png (no backend routing). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/public/assets/generated/surya-itta-hero-bg.dim_1920x1080.png",
+          "operation": "create",
+          "description": "Add the generated static hero background asset at the exact path frontend/public/assets/generated/surya-itta-hero-bg.dim_1920x1080.png (no backend routing). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/public/assets/generated/surya-itta-product-bricks.dim_1400x900.png",
+          "operation": "create",
+          "description": "Add the generated static product image asset at the exact path frontend/public/assets/generated/surya-itta-product-bricks.dim_1400x900.png (no backend routing). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/public/assets/generated/esewa-payment-visual.dim_900x900.png",
+          "operation": "create",
+          "description": "Add the generated static eSewa visual asset at the exact path frontend/public/assets/generated/esewa-payment-visual.dim_900x900.png (no backend routing). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/components/StickyHeader.tsx",
+          "operation": "modify",
+          "description": "Update header logo image source to frontend/public/assets/generated/surya-itta-logo.dim_512x512.png and update alt text to “SURYA ITTA UDHYOG logo”. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Update hero background image source to frontend/public/assets/generated/surya-itta-hero-bg.dim_1920x1080.png and hero logo source to frontend/public/assets/generated/surya-itta-logo.dim_512x512.png. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/ProductsSection.tsx",
+          "operation": "create",
+          "description": "Render frontend/public/assets/generated/surya-itta-product-bricks.dim_1400x900.png for the featured product “No 1 quality of brick” within the Products section. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/delightgo/sections/FooterSection.tsx",
+          "operation": "modify",
+          "description": "Update footer logo image source to frontend/public/assets/generated/surya-itta-logo.dim_512x512.png and ensure branding matches SURYA ITTA UDHYOG. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

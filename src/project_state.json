@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a business web app/site for SURYA ITTA UDHYOG (Manufacturing) including company information pages, product showcase, ordering (offline/online), payments (bank details + eSewa), and comments.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Company logo for SURYA ITTA UDHYOG in an industrial/brick-manufacturing style (surya-itta-logo.dim_512x512.png)\n- Hero background image featuring a brick kiln / brick stacks / manufacturing scene with warm earthy tones (surya-itta-hero-bg.dim_1920x1080.png)\n- High-quality product image of stacked finished clay bricks (surya-itta-product-bricks.dim_1400x900.png)\n- eSewa payment visual badge or QR-style graphic in green tones (esewa-payment-visual.dim_900x900.png)",
+  "existing_features": [
+    {
+      "id": "feature-rebrand-the-existing-single-page-site-content-from-the-current-restaurant-branding-to-the-company-profile-for-surya-itta-udhyog-manufacturing-and-ensure-all-user-facing-text-is-in-english",
+      "title": "Rebrand the existing single-page site content from the current restaurant branding to the company profile for “SURYA ITTA UDHYOG (Manufacturing)”, and ensure all user-facing text is in English.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-coherent-brick-manufacturing-themed-visual-design-colors-typography-spacing-imagery-applied-consistently-across-all-sections-avoiding-a-blue-purple-color-scheme",
+      "title": "Add a coherent, brick/manufacturing-themed visual design (colors, typography, spacing, imagery) applied consistently across all sections, avoiding a blue/purple color scheme.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-replace-page-sections-to-include-about-company-vision-mission-opportunity-csr-activity-careers-products-brick-product-showcase-with-images-orders-offline-online-payments-bank-details-esewa-option-contact-company-details-and-comments",
+      "title": "Create/replace page sections to include: About Company, Vision & Mission, Opportunity, CSR Activity, Careers, Products (brick product showcase with images), Orders (offline + online), Payments (bank details + eSewa option), Contact/Company Details, and Comments.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-the-provided-company-details-prominently-in-the-contact-company-details-section-and-where-appropriate-in-footer-vat-no-301579449-address-vageshwari-titraunaparsagadhi-effective-registration-date-2060-09-09-owner-singhasan-shah-teli-phone-9855027581-email-suryaitta-gmail-com-accountant-shyam-mandal",
+      "title": "Display the provided company details prominently in the Contact/Company Details section (and where appropriate in footer): VAT No 301579449; Address: Vageshwari TitraunaParsagadhi; Effective Registration Date: 2060.09.09; Owner: SINGHASAN SHAH TELI; Phone: 9855027581; Email: SURYAITTA@GMAIL.COM; Accountant: Shyam Mandal.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-online-order-feature-a-frontend-order-form-that-submits-orders-to-the-backend-for-storage-and-shows-a-success-state-include-an-offline-order-info-block-for-phone-based-ordering",
+      "title": "Implement an online order feature: a frontend order form that submits orders to the backend for storage and shows a success state; include an offline-order info block for phone-based ordering.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-payments-section-that-provides-1-a-bank-details-option-static-content-block-and-2-an-esewa-payment-option-static-content-block-optionally-including-a-provided-generated-image-such-as-a-qr-or-badge-do-not-integrate-third-party-payment-apis",
+      "title": "Implement a Payments section that provides (1) a Bank Details option (static content block) and (2) an eSewa payment option (static content block, optionally including a provided/generated image such as a QR or badge). Do not integrate third-party payment APIs.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-public-comments-feature-users-can-submit-a-comment-feedback-and-see-a-list-of-recent-comments-loaded-from-the-backend",
+      "title": "Implement a public Comments feature: users can submit a comment/feedback and see a list of recent comments loaded from the backend.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-and-render-required-generated-static-images-for-the-new-brand-logo-hero-background-product-image-esewa-visual-store-them-under-frontend-public-assets-generated-and-reference-them-directly-from-the-ui",
+      "title": "Add and render required generated static images for the new brand (logo, hero background, product image, eSewa visual). Store them under frontend/public/assets/generated and reference them directly from the UI.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create business app/site for SURYA ITTA UDHYOG with company profile details (VAT, address, registration date, owner, contact, accountant)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add content pages/sections: About Company, Vision & Mission, Opportunity, CSR Activity, Careers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add product showcase for bricks (\"No 1 quality of brick\") including product images",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add ordering options: offline order info + online ordering capability",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add payment options: bank detail option and eSewa integration/option",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add comments feature (customer comments/feedback)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Backend (single Motoko actor): add stable storage and methods to create and list Orders and Comments, suitable for use by the React frontend via the generated canister interface.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "SURYA ITTA UDHYOG WebBUILD App",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

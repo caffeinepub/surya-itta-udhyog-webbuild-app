@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.5rem;
+        
+        /* Warm terracotta/earth backgrounds for brick manufacturing theme */
+        --background: 0.96 0.020 35;
+        --foreground: 0.22 0.030 25;
+        
+        /* Card with earthy warmth */
+        --card: 0.98 0.015 40;
+        --card-foreground: 0.22 0.030 25;
+        
+        /* Popover */
+        --popover: 0.98 0.015 40;
+        --popover-foreground: 0.22 0.030 25;
+        
+        /* Terracotta/brick red primary */
+        --primary: 0.52 0.165 25;
+        --primary-foreground: 0.98 0.010 40;
+        
+        /* Warm clay secondary */
+        --secondary: 0.88 0.035 45;
+        --secondary-foreground: 0.28 0.035 20;
+        
+        /* Muted earth tones */
+        --muted: 0.86 0.025 40;
+        --muted-foreground: 0.48 0.025 30;
+        
+        /* Accent with industrial warmth */
+        --accent: 0.84 0.040 38;
+        --accent-foreground: 0.28 0.035 20;
+        
+        /* Destructive */
+        --destructive: 0.55 0.220 20;
+        --destructive-foreground: 0.98 0.010 40;
+        
+        /* Borders and inputs */
+        --border: 0.86 0.020 38;
+        --input: 0.86 0.020 38;
+        --ring: 0.52 0.165 25;
+        
+        /* Charts */
+        --chart-1: 0.52 0.165 25;
+        --chart-2: 0.62 0.140 35;
+        --chart-3: 0.72 0.110 50;
+        --chart-4: 0.58 0.095 28;
+        --chart-5: 0.68 0.125 42;
+    }
+
+    .dark {
+        /* Dark industrial/earth backgrounds */
+        --background: 0.20 0.025 22;
+        --foreground: 0.94 0.018 40;
+        
+        /* Dark card */
+        --card: 0.24 0.028 24;
+        --card-foreground: 0.94 0.018 40;
+        
+        /* Dark popover */
+        --popover: 0.22 0.026 23;
+        --popover-foreground: 0.94 0.018 40;
+        
+        /* Lighter terracotta for dark mode */
+        --primary: 0.62 0.155 28;
+        --primary-foreground: 0.98 0.010 40;
+        
+        /* Dark secondary */
+        --secondary: 0.30 0.030 26;
+        --secondary-foreground: 0.94 0.018 40;
+        
+        /* Dark muted */
+        --muted: 0.32 0.025 26;
+        --muted-foreground: 0.64 0.018 35;
+        
+        /* Dark accent */
+        --accent: 0.36 0.035 28;
+        --accent-foreground: 0.94 0.018 40;
+        
+        /* Dark destructive */
+        --destructive: 0.60 0.200 22;
+        --destructive-foreground: 0.98 0.010 40;
+        
+        /* Dark borders */
+        --border: 0.32 0.025 26;
+        --input: 0.32 0.025 26;
+        --ring: 0.62 0.155 28;
+        
+        /* Dark charts */
+        --chart-1: 0.62 0.155 28;
+        --chart-2: 0.68 0.130 35;
+        --chart-3: 0.78 0.100 50;
+        --chart-4: 0.64 0.085 28;
+        --chart-5: 0.72 0.120 42;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    /* Smooth scrolling */
+    html {
+        scroll-behavior: smooth;
+    }
+    
+    /* Focus visible styles */
+    *:focus-visible {
+        @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+    }
+}

@@ -1,0 +1,167 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-rebrand-the-existing-single-page-site-content-from-the-current-restaurant-branding-to-the-company-profile-for-surya-itta-udhyog-manufacturing-and-ensure-all-user-facing-text-is-in-english",
+      "featureTitle": "Rebrand the existing single-page site content from the current restaurant branding to the company profile for “SURYA ITTA UDHYOG (Manufacturing)”, and ensure all user-facing text is in English.",
+      "files": [
+        "frontend/src/components/delightgo/components/StickyHeader.tsx",
+        "frontend/src/components/delightgo/sections/AboutSection.tsx",
+        "frontend/src/components/delightgo/sections/FooterSection.tsx",
+        "frontend/src/components/delightgo/sections/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-coherent-brick-manufacturing-themed-visual-design-colors-typography-spacing-imagery-applied-consistently-across-all-sections-avoiding-a-blue-purple-color-scheme",
+      "featureTitle": "Add a coherent, brick/manufacturing-themed visual design (colors, typography, spacing, imagery) applied consistently across all sections, avoiding a blue/purple color scheme.",
+      "files": [
+        "frontend/src/components/delightgo/sections/AboutSection.tsx",
+        "frontend/src/components/delightgo/sections/HeroSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-replace-page-sections-to-include-about-company-vision-mission-opportunity-csr-activity-careers-products-brick-product-showcase-with-images-orders-offline-online-payments-bank-details-esewa-option-contact-company-details-and-comments",
+      "featureTitle": "Create/replace page sections to include: About Company, Vision & Mission, Opportunity, CSR Activity, Careers, Products (brick product showcase with images), Orders (offline + online), Payments (bank details + eSewa option), Contact/Company Details, and Comments.",
+      "files": [
+        "frontend/src/components/delightgo/DelightGoPage.tsx",
+        "frontend/src/components/delightgo/components/StickyHeader.tsx",
+        "frontend/src/components/delightgo/sections/CareersSection.tsx",
+        "frontend/src/components/delightgo/sections/CommentsSection.tsx",
+        "frontend/src/components/delightgo/sections/CsrActivitySection.tsx",
+        "frontend/src/components/delightgo/sections/OpportunitySection.tsx",
+        "frontend/src/components/delightgo/sections/OrdersSection.tsx",
+        "frontend/src/components/delightgo/sections/PaymentsSection.tsx",
+        "frontend/src/components/delightgo/sections/ProductsSection.tsx",
+        "frontend/src/components/delightgo/sections/VisionMissionSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-the-provided-company-details-prominently-in-the-contact-company-details-section-and-where-appropriate-in-footer-vat-no-301579449-address-vageshwari-titraunaparsagadhi-effective-registration-date-2060-09-09-owner-singhasan-shah-teli-phone-9855027581-email-suryaitta-gmail-com-accountant-shyam-mandal",
+      "featureTitle": "Display the provided company details prominently in the Contact/Company Details section (and where appropriate in footer): VAT No 301579449; Address: Vageshwari TitraunaParsagadhi; Effective Registration Date: 2060.09.09; Owner: SINGHASAN SHAH TELI; Phone: 9855027581; Email: SURYAITTA@GMAIL.COM; Accountant: Shyam Mandal.",
+      "files": [
+        "frontend/src/components/delightgo/sections/ContactSection.tsx",
+        "frontend/src/components/delightgo/sections/FooterSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-an-online-order-feature-a-frontend-order-form-that-submits-orders-to-the-backend-for-storage-and-shows-a-success-state-include-an-offline-order-info-block-for-phone-based-ordering",
+      "featureTitle": "Implement an online order feature: a frontend order form that submits orders to the backend for storage and shows a success state; include an offline-order info block for phone-based ordering.",
+      "files": [
+        "frontend/src/components/delightgo/sections/OrdersSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-payments-section-that-provides-1-a-bank-details-option-static-content-block-and-2-an-esewa-payment-option-static-content-block-optionally-including-a-provided-generated-image-such-as-a-qr-or-badge-do-not-integrate-third-party-payment-apis",
+      "featureTitle": "Implement a Payments section that provides (1) a Bank Details option (static content block) and (2) an eSewa payment option (static content block, optionally including a provided/generated image such as a QR or badge). Do not integrate third-party payment APIs.",
+      "files": [
+        "frontend/src/components/delightgo/sections/PaymentsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-public-comments-feature-users-can-submit-a-comment-feedback-and-see-a-list-of-recent-comments-loaded-from-the-backend",
+      "featureTitle": "Implement a public Comments feature: users can submit a comment/feedback and see a list of recent comments loaded from the backend.",
+      "files": [
+        "frontend/src/components/delightgo/sections/CommentsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-and-render-required-generated-static-images-for-the-new-brand-logo-hero-background-product-image-esewa-visual-store-them-under-frontend-public-assets-generated-and-reference-them-directly-from-the-ui",
+      "featureTitle": "Add and render required generated static images for the new brand (logo, hero background, product image, eSewa visual). Store them under frontend/public/assets/generated and reference them directly from the UI.",
+      "files": [
+        "frontend/src/components/delightgo/components/StickyHeader.tsx",
+        "frontend/src/components/delightgo/sections/FooterSection.tsx",
+        "frontend/src/components/delightgo/sections/HeroSection.tsx",
+        "frontend/src/components/delightgo/sections/ProductsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
